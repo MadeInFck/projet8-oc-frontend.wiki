@@ -1,0 +1,14 @@
+# Bienvenue sur le wiki du projet 8 du parcours Développeur d'application FrontEnd proposé par OpenClassrooms.
+
+### Faisant partie intégrante de ce parcours, le projet 8 demande aux étudiants de reprendre un projet existant pour : 
+- Etape 1 : corriger les bugs; 
+- Etape 2 : implémenter et compléter les tests existants; 
+- Etape 3 : auditer la performance de l'application et la comparer à une application similaire; 
+- Etape 4 : améliorer le projet. 
+
+### Ce wiki peut vous aider pour comprendre les points suivants:
+
+- Les différentes fonctionnalités de l'application, décrites en détail;
+- Le fonctionnement technique de l'application;
+- Les modifications effectuées suite à la reprise du projet;
+- L'audit de performance réalisé sur l'application ainsi qu'un comparatif avec une application similaire.
