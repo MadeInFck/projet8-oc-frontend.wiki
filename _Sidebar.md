@@ -2,4 +2,4 @@
 ### [Différentes fonctionnalités](https://github.com/MadeInFck/projet8-oc-frontend/wiki/Fonctionnalités)
 ### [Fonctionnement technique](https://github.com/MadeInFck/projet8-oc-frontend/wiki/aspect-technique)
 ### [Modifications effectuées](https://github.com/MadeInFck/projet8-oc-frontend/wiki/Modifications-apportés-et-corrections-de-bugs)
-### [Audit de performance](https://github.com/MadeInFck/projet8-oc-frontend/wiki/audit)
+### [Audit de performance](https://github.com/MadeInFck/projet8-oc-frontend/wiki/Audit-de-performance-et-comparatif)
