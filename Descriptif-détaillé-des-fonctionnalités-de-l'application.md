@@ -6,4 +6,4 @@ Les sections qui suivent décrivent le fonctionnement de chaque fonctionnalité.
 
 ## La page d'accueil
 
-<img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/Page%20d'accueil.png" width="250" height="100">
+<img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/Page%20d'accueil.png" width="350" height="200">
