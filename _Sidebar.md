@@ -1,5 +1,5 @@
 ## [Accueil](https://github.com/MadeInFck/projet8-oc-frontend/wiki/Accueil)
-### [Fonctionnalités](GitHub.com/MadeInFck/projet8-oc-frontend/wiki/fonctionnalites)
+### [Différentes fonctionnalités](GitHub.com/MadeInFck/projet8-oc-frontend/wiki/fonctionnalites)
 ### [Fonctionnement technique](GitHub.com/MadeInFck/projet8-oc-frontend/wiki/fonctionnement-technique)
 ### [Modifications effectuées](GitHub.com/MadeInFck/projet8-oc-frontend/wiki/modifications)
 ### [Audit de performance](GitHub.com/MadeInFck/projet8-oc-frontend/wiki/audit)
