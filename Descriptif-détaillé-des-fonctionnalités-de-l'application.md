@@ -6,4 +6,4 @@ Les sections qui suivent décrivent le fonctionnement de chaque fonctionnalité.
 
 ## La page d'accueil
 
-![Page d'accueil de l'application](https://github.com/MadeInFck/projet8-oc-frontend/blob/master/wiki/images/Page%20d'accueil.png)
+![Page d'accueil de l'application](https://github.com/MadeInFck/projet8-oc-frontend/wiki/images/Page%20d'accueil.png)
