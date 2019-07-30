@@ -5,4 +5,5 @@ L'application permet de créer des tâches, les modifier, les supprimer, les cl�
 Les sections qui suivent décrivent le fonctionnement de chaque fonctionnalité. 
 
 ## La page d'accueil
-/Users/mickael_fonck/Desktop/Page d'accueil.png
+
+![Page d'accueil de l'application](https://github.com/MadeInFck/projet8-oc-frontend/blob/master/wiki/images/Page%20d'accueil.png)
