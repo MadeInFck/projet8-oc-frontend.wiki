@@ -9,7 +9,7 @@
 
 ## Ce wiki peut vous aider pour comprendre les points suivants:
 
-* [Les différentes fonctionnalités](https://github.com/MadeInFck/projet8-oc-frontend/wiki/Fonctionnalités) de l'application, décrites en détail;
+* [Les différentes fonctionnalités](https://github.com/MadeInFck/projet8-oc-frontend/wiki/Descriptif-détaillé-des-fonctionnalités-de-l'application) de l'application, décrites en détail;
 * [Le fonctionnement technique](https://github.com/MadeInFck/projet8-oc-frontend/wiki/Aspect-technique) de l'application;
 * [Les modifications effectuées](https://github.com/MadeInFck/projet8-oc-frontend/wiki/Modifications-apportés-et-corrections-de-bugs) suite à la reprise du projet;
 * [L'audit de performance](https://github.com/MadeInFck/projet8-oc-frontend/wiki/Audit-de-performance-et-comparatif) réalisé sur l'application ainsi qu'un comparatif avec une application similaire.
