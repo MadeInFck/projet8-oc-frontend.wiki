@@ -3,4 +3,6 @@ Cette application permet de gérer une liste de tâches, communément appelée _
 L'application permet de créer des tâches, les modifier, les supprimer, les clôturer, les réactiver et les filtrer selon leur statut (terminé ou active).
 
 Les sections qui suivent décrivent le fonctionnement de chaque fonctionnalité. 
-## Les différentes fonctionnalités 
+
+## La page d'accueil
+/Users/mickael_fonck/Desktop/Page d'accueil.png
