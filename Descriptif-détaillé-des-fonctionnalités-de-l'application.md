@@ -6,8 +6,10 @@ Les sections qui suivent décrivent le fonctionnement de chaque fonctionnalité.
 
 ## La page d'accueil
 
+L'application se base sur une page unique dans laquelle une fenêtre blanche vous invite à entrer votre première tâche à accomplir. En dessous, quelques instructions vous guide pour notamment modifier le nom d'une tâche en double cliquant dessus.
+<br>
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/Page%20d'accueil.png" width="350" height="200">
-
+<br>
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/modification-tâche.png" width="350" height="200">
 
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/tâche-terminee-supprimer.png" width="350" height="200">
