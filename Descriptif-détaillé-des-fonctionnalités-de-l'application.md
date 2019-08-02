@@ -24,20 +24,36 @@ Vous aurez alors accès à:<br>
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/tâche-terminee-supprimer.png" width="350" height="200">
 <br>
 
+
 ## Les filtres
 
-<img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/tâches-actives.png" width="350" height="200">
+### Filtre _All_
 
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/tâches-ajoutées.png" width="350" height="200">
+<br>
+Par défaut, le filtre sélectionné est _All_.
+Vous visualiserez donc toutes les tâches que vous aurez insérées, qu'elles soient actives ou terminées.
+
+### Filtre _Active_
+
+<img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/tâches-actives.png" width="350" height="200">
+<br>
+En cliquant sur le filtre _Active_, vous pourrez visualiser uniquement les tâches qu'il vous reste à accomplir.
+
+### Filtre _Completed_
 
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/tâches-completed.png" width="350" height="200">
+<br>
+En cliquant sur le filtre _Completed_, vous ne visualiserez que les tâches que vous avez taggées comme terminées.
 
 ## Activer ou terminer toutes les tâches
 
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/tâches-toutes-terminées.png" width="350" height="200">
 <br>
+Si vous souhaitez tagger toutes vos tâches comme terminées ou revenir en les rendant à nouveau active, il vous suffit de cliquer sur le chevron orienté vers le bas situé en haut de la fenêtre, à gauche de l'espace où vous avez déjà entré vos tâches.
 
-##Supprimer toutes les tâches terminées
+## Supprimer toutes les tâches terminées
 
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/clear-completed.png" width="350" height="200">
 <br>
+Enfin, vous pouvez également effacer les tâches que vous avez déjà étagées comme terminées en cliquant en bas à droite de la fenêtre sur _Clear completed_ (ici souligné sur l'image). Ce filtre n'apparaît que si l'une de vos tâches a été taguée comme terminée.
