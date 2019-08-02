@@ -17,7 +17,6 @@ Après avoir entré plusieurs tâches, voilà à quoi ressemblera votre page.
 Vous aurez alors accès à:<br>
 * un compteur du nombre de tâche non terminées;
 * 3 filtres pour afficher vos tâches selon 3 critères : toutes, celles non terminées et celles terminées;
-<br>
 
 ## Terminer vos tâches, les rendre active ou les supprimer.
 
