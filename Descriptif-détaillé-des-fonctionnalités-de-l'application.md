@@ -19,11 +19,13 @@ Vous aurez alors accès à:<br>
 * 3 filtres pour afficher vos tâches selon 3 critères : toutes, celles non terminées et celles terminées;
 <br>
 
-## Terminer vos tâches et les supprimer
+## Terminer vos tâches, les rendre active ou les supprimer.
 
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/tâche-terminee-supprimer.png" width="350" height="200">
 <br>
-
+Pour tagger une tâche comme terminée, il vous faut cliquer sur le cercle qui se situe à gauche de la tâche concernée. Un _check_ vert apparaîtra alors au milieu de ce cercle et la tâche se trouvera grisée et rayée pour symboliser cette complétude.
+<br>
+Pour supprimer une tâche, il vous suffit de survoler la tâche concernée avec le pointeur de votre souris. Une croix rouge apparaîtra alors à l'extrémité droite. Un simple clic sur cette croix permet de supprimer cette tâche. 
 
 ## Les filtres
 
@@ -50,7 +52,7 @@ En cliquant sur le filtre _Completed_, vous ne visualiserez que les tâches que 
 
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/tâches-toutes-terminées.png" width="350" height="200">
 <br>
-Si vous souhaitez tagger toutes vos tâches comme terminées ou revenir en les rendant à nouveau active, il vous suffit de cliquer sur le chevron orienté vers le bas situé en haut de la fenêtre, à gauche de l'espace où vous avez déjà entré vos tâches.
+Si vous souhaitez tagger toutes vos tâches comme terminées ou revenir en les rendant à nouveau active, il vous suffit de cliquer sur le chevron orienté vers le bas situé en haut de la fenêtre, à gauche de l'espace où vous avez déjà entré vos tâches. Le premier clic les taggera comme terminées, le second comme toutes actives.
 
 ## Supprimer toutes les tâches terminées
 
