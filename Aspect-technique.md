@@ -12,24 +12,24 @@ Il vous suffit ensuite d'entrer le chemin vers le fichier ```index.html``` dans 
 
 L'arborescence suivant (non complète) présente les dossiers et fichiers importants du projet.
 
-OpenClassrooms-Projet-8-To-do-List-Javascript
-|
-│ index.html
-│
-├─── js
-│       app.js
-│       controller.js
-│       helpers.js
-│       model.js
-│       store.js
-│       template.js
-│       view.js
-│
-├─── node_modules
-│
-└─── test
-        ControllerSpec.js
-        SpecRunner.html
+`OpenClassrooms-Projet-8-To-do-List-Javascript`
+`|`
+`│ index.html`
+`│`
+`├─── js`
+`│       app.js`
+`│       controller.js`
+`│       helpers.js`
+`│       model.js`
+`│       store.js`
+`│       template.js`
+`│       view.js`
+`│`
+`├─── node_modules`
+`│`
+`└─── test`
+        `ControllerSpec.js`
+        `SpecRunner.html`
 
 Le dossier js contient le cœur même de l'application. Ce sont ces fichiers qui permettent de gérer entièrement la todo-list dans le fichier index.html .
 
