@@ -2,9 +2,9 @@
 
 Pour obtenir cette application, il vous faut dans un premier temps:
 * soit télécharger le projet en cliquant sur le lien suivant : [https://github.com/MadeInFck/projet8-oc-frontend](https://github.com/MadeInFck/projet8-oc-frontend)
-* soit cloner la dernière version du projet via le lien donné précédemment ou avec la commande suivante dans votre terminal: ``git clone https://github.com/MadeInFck/projet8-oc-frontend.git``.
+* soit cloner la dernière version du projet via le lien donné précédemment ou avec la commande suivante dans votre terminal: `git clone https://github.com/MadeInFck/projet8-oc-frontend.git`.
 <br>
-Après avoir installé le projet dans le dossier de votre choix, positionnez vous dans ce répertoire et lancez la commande suivante : ```npm install```. Les différents modules et dépendances nécessaires au bon fonctionnement du projet s'installeront.
+Après avoir installé le projet dans le dossier de votre choix, positionnez vous dans ce répertoire et lancez la commande suivante : ``npm install``. Les différents modules et dépendances nécessaires au bon fonctionnement du projet s'installeront.
 <br>
 Il vous suffit ensuite d'entrer le chemin vers le fichier ``index.html`` dans votre navigateur pour lancer l'application.
 
