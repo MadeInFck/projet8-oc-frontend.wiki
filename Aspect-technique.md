@@ -1,9 +1,15 @@
 ## Installation
 
-Téléchargez la dernière version du projet ou clonez le sur votre machine avec la commande ``git clone https://github.com/MadeInFck/projet8-oc-frontend.git``.
-Une fois les fichiers installés dans un repertoire, allez dans ce repertoire et lancer la commande npm install pour y installer les dépendances.
-Lancez le fichier index.html qui se trouve à la racine du projet.
-Vue d'ensemble
+Pour obtenir cette application, il vous faut dans un premier temps:
+* soit télécharger le projet en cliquant sur le lien suivant : [https://github.com/MadeInFck/projet8-oc-frontend](https://github.com/MadeInFck/projet8-oc-frontend)
+* soit cloner la dernière version du projet via le lien donné précédemment ou avec la commande suivante dans votre terminal: ``git clone https://github.com/MadeInFck/projet8-oc-frontend.git``.
+<br>
+Après avoir installé le projet dans le dossier de votre choix, positionnez vous dans ce répertoire et lancez la commande suivante : ``npm install``. Les différents modules et dépendances nécessaires au bon fonctionnement du projet s'installeront.
+<br>
+Il vous suffit ensuite d'entrer le chemin vers le fichier ``index.html`` dans votre navigateur pour lancer l'application.
+
+## Structure de l'application
+
 L'arborescence suivant (non complète) présente les dossiers et fichiers importants du projet.
 
 OpenClassrooms-Projet-8-To-do-List-Javascript
@@ -24,6 +30,7 @@ OpenClassrooms-Projet-8-To-do-List-Javascript
 └─── test
         ControllerSpec.js
         SpecRunner.html
+
 Le dossier js contient le cœur même de l'application. Ce sont ces fichiers qui permettent de gérer entièrement la todo-list dans le fichier index.html .
 
 Le dossier node_modules contient le framework de test unitaire Jasmine et contiendra, suite à la commande npm install les fichiers nécessaires au bon affichage de l'application dans le navigateur.
