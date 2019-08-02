@@ -10,7 +10,14 @@ L'application se base sur une page unique dans laquelle une fenêtre blanche vou
 <br>
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/Page%20d'accueil.png" width="350" height="200">
 <br>
+Après avoir entré plusieurs tâches, voilà à quoi ressemblera votre page.
+<br>
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/modification-tâche.png" width="350" height="200">
+<br>
+Vous aurez alors accès à:<br>
+* un compteur du nombre de tâche non terminées;
+* 3 filtres pour afficher vos tâches selon 3 critères : toutes, celles non terminées et celles terminées;
+<br>
 
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/tâche-terminee-supprimer.png" width="350" height="200">
 
