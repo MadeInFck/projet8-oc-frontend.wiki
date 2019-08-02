@@ -18,18 +18,26 @@ Vous aurez alors accès à:<br>
 * un compteur du nombre de tâche non terminées;
 * 3 filtres pour afficher vos tâches selon 3 critères : toutes, celles non terminées et celles terminées;
 <br>
+
 ## Terminer vos tâches et les supprimer
+
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/tâche-terminee-supprimer.png" width="350" height="200">
 <br>
+
 ## Les filtres
+
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/tâches-actives.png" width="350" height="200">
 
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/tâches-ajoutées.png" width="350" height="200">
 
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/tâches-completed.png" width="350" height="200">
+
 ## Activer ou terminer toutes les tâches
+
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/tâches-toutes-terminées.png" width="350" height="200">
 <br>
+
 ##Supprimer toutes les tâches terminées
+
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/clear-completed.png" width="350" height="200">
 <br>
