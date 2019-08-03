@@ -17,10 +17,11 @@ Une erreur 404 est systématiquement générée au chargement de l'application d
 #### Les boucles <code>for</code>
 [Le remplacement d'une double boucle <code>for</code>](https://github.com/MadeInFck/projet8-oc-frontend/commit/287a7dbff0170dacdc5f9b744a7f77b3a0e931aa) par une simple boucle permet de fluidifier le code.
 <br>
-D'une manière générale à travers tout le code, les boucles <code>for</code> implémentent une double déclaration de variable. Cela peut s'avérer plus économe pour les anciens navigateurs. A cet effet, aucune modification n'a été faite. Pour autant, les nouveaux navigateurs mettent en cache la valeur de seuil et ne sont pas impactés par cette moindre performance.<br>
+D'une manière générale à travers tout le code, les boucles <code>for</code> implémentent une double déclaration de variable. Cela peut s'avérer plus économe pour les anciens navigateurs. A cet effet, aucune modification n'a été faite. 
 <code>
 for (var i = 0, len = todos.length; i < len; i++) {}
-</code> 
+</code>
+Pour autant, les nouveaux navigateurs mettent en cache la valeur de seuil et ne sont pas impactés par cette moindre performance.
 #### Simplification par la fonction <code>trim</code>
 [Remplacement d'un morceau de code](https://github.com/MadeInFck/projet8-oc-frontend/commit/94002b8bdac63961610cd82fd3066ed54596c692) par une fonction plus directe: <code>trim()</code>.
 #### Suppression de <code>console.log</code>
