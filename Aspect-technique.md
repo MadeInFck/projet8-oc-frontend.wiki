@@ -91,29 +91,29 @@ Ce fichier est principalement en charge de l'affichage de l'application. Les fon
 
 Le code HTML de la page est modifié au travers des fonctions de ce fichier.
 
-* <code>View</code> : Définit le template à utiliser et prépare les éléments à cibler via les class CSS.
-* <code>View.prototype._removeItem</code> : Supprimer un todo.
-* <code>View.prototype._clearCompletedButton</code> : Affiche ou cache le bouton "Clear completed".
-* <code>View.prototype._setFilter</code> : "Active" visuellement le bouton de filtre sélectionné.
-* <code>View.prototype._elementComplete</code> : Raye ou déraye un todo.
-* <code>View.prototype._editItem</code> : Gère l'affichage lors de l'édition du titre d'un todo existante.
-* <code>View.prototype._editItemDone</code> : Remet un affichage normal au todo qui vient d'être modifié.
-* <code>View.prototype.render</code> : Va, selon les paramètres utilisés, lancé une des fonctions suivantes.
-* <code>showEntries</code> : affiche les todos.
-* <code>removeItem</code> : retire un todo.
-* <code>updateElementCount</code> : met à jour le nombre de todos.
-* <code>clearCompletedButton</code> : mets à jour le bouton Clear completed.
-* <code>contentBlockVisibility</code> : affiche ou masque le "footer" de la todo-list.
-* <code>toggleAll</code> : Check tous les éléments.
-* <code>setFilter</code> : Gère l'affichage des filtres.
-* <code>clearNewTodo</code> : Vide le champ texte principal de la todo-list.
-* <code>elementComplete</code> : Gère l'affichage d'un todo complété.
-* <code>editItem</code> : Gère l'affichage d'un todo en cours de modification.
-* <code>editItemDone</code> : Gère l'affichage d'un todo dont la modification vient d'être terminée.
-* <code>View.prototype._itemId</code> : Récupère l'ID d'un todo.
-* <code>View.prototype._bindItemEditDone</code> : Gère l'affichage lors de la perte de focus du todo en cours d'édition.
-* <code>View.prototype._bindItemEditCancel</code> : Gère l'affichage du todo dont la modification est annulée.
-* <code>View.prototype.bind</code> : Attache un gestionnaire d'évènement, avec des évènements javascript associées qui permettront d'effectuer le rendu.
+* <code>View</code> : définir le _template_ à utiliser et préparer les éléments à cibler au travers des classes CSS.
+* <code>View.prototype._removeItem</code> : supprimer une tâche;
+* <code>View.prototype._clearCompletedButton</code> : afficher ou cacher le bouton _Clear completed_;
+* <code>View.prototype._setFilter</code> : activer visuellement le bouton du filtre sélectionné;
+* <code>View.prototype._elementComplete</code> : rayer ou "dérayer" une tâche;
+* <code>View.prototype._editItem</code> : gérer l'affichage lors de l'édition du titre d'une tâche existante;
+* <code>View.prototype._editItemDone</code> : remettre un affichage normal à la tâche qui vient d'être modifiée;
+* <code>View.prototype.render</code> : lancer l'une des fonctions suivantes;
+* <code>showEntries</code> : afficher les tâches;
+* <code>removeItem</code> : retirer une tâche;
+* <code>updateElementCount</code> : mettre à jour le nombre de tâches;
+* <code>clearCompletedButton</code> : mettre à jour le bouton _Clear completed_;
+* <code>contentBlockVisibility</code> : afficher ou masquer le _footer_ de la liste de tâches;
+* <code>toggleAll</code> : terminer ou activer toutes les tâches;
+* <code>setFilter</code> : gérer l'affichrage des filtres;
+* <code>clearNewTodo</code> : vide le champ texte principal de la liste de tâches;
+* <code>elementComplete</code> : gére l'affichage d'une tâche terminée;
+* <code>editItem</code> : gérer l'affichage d'une tâche en cours de modification;
+* <code>editItemDone</code> : gérer l'affichage d'une tâche dont la modification vient d'être terminée;
+* <code>View.prototype._itemId</code> : récupérer l'ID d'une tâche;
+* <code>View.prototype._bindItemEditDone</code> : gérer l'affichage lors de la perte de focus d'une tâche en cours d'édition;
+* <code>View.prototype._bindItemEditCancel</code> : gérer l'affichage de la tâche dont la modification est annulée;
+* <code>View.prototype.bind</code> : attacher un gestionnaire d'évènement avec des évènements javascript associés qui permettront d'effectuer le rendu.
 
 ### [controller.js](https://github.com/MadeInFck/projet8-oc-frontend/blob/master/js/controller.js)
 C'est dans ce fichier que les données de la base (Model) et l'affichage du site (View) seront mis en relation en fonction des actions de l'utilisateur. Quand une action sera effectuée, le controller fera en sorte que cela affecte à la fois les données et l'affichage.
