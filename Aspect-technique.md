@@ -87,11 +87,9 @@ Ce fichier initialise le modèle et s'occupe de récupérer et de gérer les inf
 * <code>Model.prototype.getCount</code> : compter le nombre de tâches.
 
 ### [view.js](https://github.com/MadeInFck/projet8-oc-frontend/tree/master/js/view.js)
-Ce fichier va se concentrer sur l'affichage. Les fonctions vont se charger de prendre les données qu'on lui donne (depuis model.js via controller.js) et de les afficher en se servant du template qu'on aura défini dans template.js.
+Ce fichier est principalement en charge de l'affichage de l'application. Les fonctions sont responsables de prendre les données fournies et de les afficher en se servant du _template_ défini dans <code>[template.js](https://github.com/MadeInFck/projet8-oc-frontend/tree/master/js/template.js)</code>.
 
-Bien qu'il n'y ai pas de code HTML (comme dit précédemment, cette partie est dans le fichier template.js), c'est pourtant bien le code HTML de la page qui sera modifiée à travers les fonctions de ce fichier.
-
-Il y a deux methods principales liée à la fonction View : bind et render. Toutes les autres sont utilisées par ces deux methods. Nous allons tout détaillé, dans l'ordre d'écriture du code :
+Le code HTML de la page est modifié au travers des fonctions de ce fichier.
 
 * <code>View</code> : Définit le template à utiliser et prépare les éléments à cibler via les class CSS.
 * <code>View.prototype._removeItem</code> : Supprimer un todo.
@@ -138,9 +136,9 @@ C'est dans ce fichier que les données de la base (Model) et l'affichage du site
 * <code>Controller.prototype._updateFilterState</code> : Mettre à jour le statut coché selon l'url.
 
 ### [store.js](https://github.com/MadeInFck/projet8-oc-frontend/tree/master/js/store.js)
-Ce fichier crée une nouvel objet qui sera la base de données et qui sera stockée dans le LocalStorage du navigateur. À noter que ces méthodes ne sont appelées que dans le fichier <code>[model.js](https://github.com/MadeInFck/projet8-oc-frontend/tree/master/js/model.js)</code>.
+Ce fichier crée une nouvel objet qui sera la base de données. Cette base est stockée dans le _LocalStorage_ du navigateur. À noter que ces méthodes ne sont appelées que dans le fichier <code>[model.js](https://github.com/MadeInFck/projet8-oc-frontend/tree/master/js/model.js)</code>.
 
-* <code>Store</code> : créer une nouvelle base de données dans le LocalStorage du navigateur si elle n'existe pas déjà;
+* <code>Store</code> : créer une nouvelle base de données dans le _LocalStorage_ du navigateur si elle n'existe pas déjà;
 * <code>Store.prototype.find</code> : permettre de trouver un item dans la base à partir d'une requête;
 * <code>Store.prototype.findAll</code> : récupérer tous les items de la base;
 * <code>Store.prototype.save</code> : enregistrer un nouvel item ou mettre à jour un item déjà existant;
