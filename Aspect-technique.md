@@ -10,7 +10,7 @@ Il suffit ensuite d'entrer le chemin vers le fichier <code>index.html</code> dan
 
 ## Structure de l'application
 
-L'arborescence suivant (non complète) présente les dossiers et fichiers importants du projet.
+L'arborescence suivante, non exhaustive, présente les dossiers et fichiers importants du projet.
 
 OpenClassrooms-Projet-8-To-do-List-Javascript<br>
 |<br>
