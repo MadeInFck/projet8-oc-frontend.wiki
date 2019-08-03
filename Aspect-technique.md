@@ -157,13 +157,14 @@ Contrairement au modèle classique de MVC, le code HTML n'est pas géré dans la
 ## Tests unitaires
 Le _framework utilisé est Jasmine et permet de mettre en oeuvre les tests créés pour cette application. Pour accéder aux résultats des tests, il suffit d'ouvrir le fichier <code>[SpecRunner.html](https://github.com/MadeInFck/projet8-oc-frontend/blob/master/test/ControllerSpec.js)</code> dans votre navigateur, fichier situé dans le dossier test.
 
-Les tests se trouvent dans le fichier <code>[ControllerSpec.js](https://github.com/MadeInFck/projet8-oc-frontend/blob/master/test/ControllerSpec.js)</code> et vérifient la plupart des cas d'utilisation du site. Pour exemple :
-
-Le chargement de l'affichage "All" quand on arrive sur le site.
-Le chargement des todos filtrés, en fonction du hashtag présent dans l'url du site.
-L'affichage du footer de la todo-list en fonction de la présence ou non de todos.
-L'affichage du bouton "Clear completed" ou non.
-L'activation ou désactivation des todos.
-L'ajout ou la suppression de todos,
-L'affichage du champ texte.
-L'édition du titre d'un todo.
+Les tests se trouvent dans le fichier <code>[ControllerSpec.js](https://github.com/MadeInFck/projet8-oc-frontend/blob/master/test/ControllerSpec.js)</code> et vérifient la plupart des cas d'utilisation du site.
+<br>
+Pour exemple :
+* le chargement de l'affichage "All" quand on arrive sur le site.
+* le chargement des todos filtrés, en fonction du hashtag présent dans l'url du site.
+* l'affichage du footer de la todo-list en fonction de la présence ou non de todos.
+* l'affichage du bouton "Clear completed" ou non.
+* l'activation ou désactivation des todos.
+* l'ajout ou la suppression de todos,
+* l'affichage du champ texte.
+* l'édition du titre d'un todo.
