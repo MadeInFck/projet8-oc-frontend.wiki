@@ -26,21 +26,40 @@ OpenClassrooms-Projet-8-To-do-List-Javascript<br>
 │       view.js<br>
 │<br>
 ├─── node_modules<br>
+|       todomvc-common/base.css
+|       todomvc-app-css/index.css
 │<br>
 └─── test<br>
         ControllerSpec.js<br>
         SpecRunner.html<br>
 
-Le dossier js contient le cœur même de l'application. Ce sont ces fichiers qui permettent de gérer entièrement la todo-list dans le fichier index.html .
+Tout d'abord, l'interface visuelle est gérée par 3 fichiers:
+* index.html
+* todomvc-common/base.css (dans le dossier node_modules)
+* todomvc-app-css/index.css (dans le dossier node_modules)
 
-Le dossier node_modules contient le framework de test unitaire Jasmine et contiendra, suite à la commande npm install les fichiers nécessaires au bon affichage de l'application dans le navigateur.
+Le dossier js est responsable quant à lui de la gestion de l'application et constitue le coeur de l'application. 
 
-Le dossier test contient les fameux tests unitaires qui utilise Jasmine.
+Le dossier node_modules contient les fichiers responsable du bon affichage de l'interface comme évoqué précédemment. Il contient également lee _framework_ de test Jasmine qui sera évoqué plus tard dans cette page.
 
-Fonctionnement technique de l'application
-Nous allons détailler les fichiers du dossier js car c'est là que la magie opère.
+Enfin, le dossier test contient les tests unitaires déployés par le biais de Jasmine.
 
-helpers.js
+## Fonctionnement technique dans le détail
+
+Parler du fonctionnement technique de l'application revient à décrire globalement la structure du dossier <code>js</code>. Ce répertoire contient 7 fichiers:
+* app.js
+* helpers.js
+* model.js
+* view.js
+* controller.js
+* template.js
+* store.js
+
+Vous constatez donc que cette application est construite sur un _pattern_ MVC.
+
+### app.js
+
+###helpers.js
 Ce n'est pas le fichier le plus important, mais il est primordiale d'aller le lire avant les autres si on souhaite comprendre pleinement certains bouts de code dans les autres fichiers. Au lieu de charger une dépendance très lourde comme jQuery afin d'effectuer quelques opérations très légères, nous avons créé des helpers.
 
 qs : Nommé ainsi pour querySelector, récupère le premier élément html d'après un sélecteur à l'intérieur d'un autre élement (scope).
@@ -54,7 +73,8 @@ C'est ici que l'application s'initialisera, avec sa base de données, son contro
 
 Todo : met en place la todo-list "todos-vaillajs" qui sera stockée dans le LocalStorage du navigateur. Elle crée une instance du model qui permettra d'intéragir avec les données (créer, lire, mettre à jour, efface). Le template html de base d'un todo est définit ici, et la view par défaut est attachée à ce template. (dans ce projet, la viewne contient pas de HTML, tout est dans le template.js) Le controller fait alors le lien entre le model et la view.
 setView : gère le chargement de la view en fonction de l'url actuelle. Cette fonction est appelée au chargement de la page, mais également lorsque le hashtag de l'url change.
-store.js
+
+### store.js
 Ce fichier va créer une nouvel objet qui sera la base de données et qui sera stockée dans le LocalStorage du navigateur. Nous allons décrire la fonction Store et ses méthodes. À noter que ces méthodes ne sont appelées que dans le fichier model.js.
 
 Store : Créé une nouvelle base de données dans le LocalStorage du navigateur, si elle n'existe pas déjà.
@@ -63,7 +83,8 @@ Store.prototype.findAll : Récupère tous les items de la base.
 Store.prototype.save : Enregistre un nouvel item, ou met à jour un item déjà existant.
 Store.prototype.remove : Retirer un item de la base.
 Store.prototype.drop : Efface toute la base.
-model.js
+
+### model.js
 Ce fichier va initialiser le model et s'occupera de récupérer et de gérer les informations dans la base. Nous allons décrire la fonction Model et ses méthodes. À noter que ces méthodes ne sont appelées que dans le fichier model.js, ainsi que dans le fichier controller.js qui va se charger de faire le lien entre la gestion des données et l'affichage des données.
 
 Model : Créé une nouvelle instance de model.
@@ -73,14 +94,16 @@ Model.prototype.update : Met à jour un model.
 Model.prototype.remove : Supprime un model du stockage.
 Model.prototype.removeAll : Supprime tous les models du stockage.
 Model.prototype.getCount : Compte le nombre de todos.
-template.js
+
+### template.js
 Contrairement au modèle classique de MVC, le code HTML n'est pas géré dans la view mais dans le fichier template.js. Nous allons décrire la fonction Template et ses méthodes. À noter que ces méthodes ne sont appelées que dans les fichiers template.js et view.js.
 
 Template : Fourni un template par défaut.
 Template.prototype.show : Récupère le template par défaut et y injecte les informations du todo.
 Template.prototype.itemCounter : Gère l'affichage du nombre de todos.
 Template.prototype.clearCompletedButton : Gère l'affichage du bouton "Clear completed".
-view.js
+
+### view.js
 Ce fichier va se concentrer sur l'affichage. Les fonctions vont se charger de prendre les données qu'on lui donne (depuis model.js via controller.js) et de les afficher en se servant du template qu'on aura défini dans template.js.
 
 Bien qu'il n'y ai pas de code HTML (comme dit précédemment, cette partie est dans le fichier template.js), c'est pourtant bien le code HTML de la page qui sera modifiée à travers les fonctions de ce fichier.
@@ -129,10 +152,11 @@ Controller.prototype.toggleAll : Coche ou décoche tous les todos.
 Controller.prototype._updateCount : Met à jour le nombre de todos.
 Controller.prototype._filter : Filtre les todos selon leur statut.
 Controller.prototype._updateFilterState : Mets à jour le statut coché selon l'url.
-Tests unitaires
-Nous utilisons Jasmine pour tester notre application. Pour lancer les tests, il suffit d'ouvrir le fichier SpecRunner.html situé dans le dossier test.
 
-Les tests se trouvent dans le fichier ControllerSpec.js et vérifient la plupart des cas d'utilisation du site, comme par exemple :
+## Tests unitaires
+Le _framework utilisé est Jasmine et permet de mettre en oeuvre les tests créés pour cette application. Pour accéder aux résultats des tests, il suffit d'ouvrir le fichier <code>SpecRunner.html</code> dans votre navigateur, fichier situé dans le dossier test.
+
+Les tests se trouvent dans le fichier <code>[ControllerSpec.js](https://github.com/MadeInFck/projet8-oc-frontend/blob/master/test/ControllerSpec.js)</code> et vérifient la plupart des cas d'utilisation du site. Pour exemple :
 
 Le chargement de l'affichage "All" quand on arrive sur le site.
 Le chargement des todos filtrés, en fonction du hashtag présent dans l'url du site.
@@ -142,11 +166,3 @@ L'activation ou désactivation des todos.
 L'ajout ou la suppression de todos,
 L'affichage du champ texte.
 L'édition du titre d'un todo.
-etc...
- Pages 5
-Description fonctionnelle
-Description technique
-Bugs, optimisations et tests unitaires
-Audit technique et fonctionnel
-Clone this wiki locally
-https://github.com/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript.wiki.git
