@@ -68,22 +68,22 @@ La fonction <code>setView</code> gère, quant à elle, le chargement de la view 
 ### [helpers.js](https://github.com/MadeInFck/projet8-oc-frontend/tree/master/js/helpers.js)
 Loin d'être le fichier le plus important, ce fichier permet néanmoins l'implémentation de quelques fonctions utilitaires simples et communément utilisés dans l'ensemble des fichiers JS. Ce procédé permet ainsi d'éviter le chargement d'un _framework_ tel que _Jquery_, ce qui alourdirait considérablement le poids de l'application pour l'utilisation de quelques fonctionnalités. 
 
-* <code>qs</code> : nommé ainsi pour querySelector, récupère le premier élément html d'après un sélecteur à l'intérieur d'un autre élement (scope).
-* <code>qsa</code> : nommé ainsi pour query SelectorAll, récupères tous les éléments html d'après un sélecteur à l'intérieur d'un autre élement (scope).
-* <code>$on</code> : attacher un addEventListener à un élément existant.
-* <code>$delegate</code> : attacher un gestionnaire d'évènements à un élément existant ou qui sera créé par la suite.
-* <code>$parent</code> : permettre de récupérer le parent d'un élément html.
+* <code>qs</code> : nommé ainsi pour querySelector, récupère le premier élément html d'après un sélecteur à l'intérieur d'un autre élement (scope);
+* <code>qsa</code> : nommé ainsi pour query SelectorAll, récupères tous les éléments html d'après un sélecteur à l'intérieur d'un autre élement (scope);
+* <code>$on</code> : attacher un addEventListener à un élément existant;
+* <code>$delegate</code> : attacher un gestionnaire d'évènements à un élément existant ou qui sera créé par la suite;
+* <code>$parent</code> : permettre de récupérer le parent d'un élément html;
 * <code>forEach</code> : simplifier la gestion d'un forEach sur des éléments HTML.
 
 ### [model.js](https://github.com/MadeInFck/projet8-oc-frontend/tree/master/js/model.js)
 Ce fichier initialise le modèle et s'occupe de récupérer et de gérer les informations dans la base de données. Ces méthodes ne sont appelées que par les fichiers <code>[model.js](https://github.com/MadeInFck/projet8-oc-frontend/tree/master/js/model.js)</code> et <code>[controller.js](https://github.com/MadeInFck/projet8-oc-frontend/tree/master/js/controller.js)</code>.
 
-* <code>Model</code> : créer une nouvelle instance de <code>model</code>.
-* <code>Model.prototype.create</code> : créer un nouveau model de tâche.
-* <code>Model.prototype.read</code> : récupérer un ou plusieurs modèles du stockage existant.
-* <code>Model.prototype.update</code> : mettre à jour <code>model</code>.
-* <code>Model.prototype.remove</code> : supprimer un modèle du stockage.
-* <code>Model.prototype.removeAll</code> : supprimer tous les modèles du stockage.
+* <code>Model</code> : créer une nouvelle instance de <code>model</code>;
+* <code>Model.prototype.create</code> : créer un nouveau model de tâche;
+* <code>Model.prototype.read</code> : récupérer un ou plusieurs modèles du stockage existant;
+* <code>Model.prototype.update</code> : mettre à jour <code>model</code>;
+* <code>Model.prototype.remove</code> : supprimer un modèle du stockage;
+* <code>Model.prototype.removeAll</code> : supprimer tous les modèles du stockage;
 * <code>Model.prototype.getCount</code> : compter le nombre de tâches.
 
 ### [view.js](https://github.com/MadeInFck/projet8-oc-frontend/tree/master/js/view.js)
@@ -91,7 +91,7 @@ Ce fichier est principalement en charge de l'affichage de l'application. Les fon
 
 Le code HTML de la page est modifié au travers des fonctions de ce fichier.
 
-* <code>View</code> : définir le _template_ à utiliser et préparer les éléments à cibler au travers des classes CSS.
+* <code>View</code> : définir le _template_ à utiliser et préparer les éléments à cibler au travers des classes CSS;
 * <code>View.prototype._removeItem</code> : supprimer une tâche;
 * <code>View.prototype._clearCompletedButton</code> : afficher ou cacher le bouton _Clear completed_;
 * <code>View.prototype._setFilter</code> : activer visuellement le bouton du filtre sélectionné;
@@ -116,24 +116,24 @@ Le code HTML de la page est modifié au travers des fonctions de ce fichier.
 * <code>View.prototype.bind</code> : attacher un gestionnaire d'évènement avec des évènements javascript associés qui permettront d'effectuer le rendu.
 
 ### [controller.js](https://github.com/MadeInFck/projet8-oc-frontend/blob/master/js/controller.js)
-C'est dans ce fichier que les données de la base (Model) et l'affichage du site (View) seront mis en relation en fonction des actions de l'utilisateur. Quand une action sera effectuée, le controller fera en sorte que cela affecte à la fois les données et l'affichage.
+C'est dans ce fichier que les données et l'affichage du site seront mis en relation en fonction des actions de l'utilisateur. Quand une action est effectuée, le _controller_ fait en sorte que cela affecte à la fois les données et l'affichage.
 
-* <code>Controller</code> : Créer le lien entre le model et la view.
-* <code>Controller.prototype.setView</code> : Initialiser la vue.
-* <code>Controller.prototype.showAll</code> : Afficher toutes les tâches.
-* <code>Controller.prototype.showActive</code> : Afficherr les tâches actives.
-* <code>Controller.prototype.showCompleted</code> : Afficher les tâches terminées.
-* <code>Controller.prototype.addItem</code> : Ajouter une tâche.
-* <code>Controller.prototype.editItem</code> : Modifier le titre d'une tâche.
-* <code>Controller.prototype.editItemSave</code> : Enregistrer une tâche dont le titre a été modifié.
-* <code>Controller.prototype.editItemCancel</code> : Annuler la modification du titre d'une tâche.
-* <code>Controller.prototype.removeItem</code> : Supprimer une tâche.
-* <code>Controller.prototype.removeCompletedItems</code> : Supprimer tous les tâches terminées.
-* <code>Controller.prototype.toggleComplete</code> : Cocher ou décocher une tâche.
-* <code>Controller.prototype.toggleAll</code> : Cocher ou décocher tous les tâches.
-* <code>Controller.prototype._updateCount</code> : Mettre à jour le nombre de tâches.
-* <code>Controller.prototype._filter</code> : Filtrer les tâches selon leur statut.
-* <code>Controller.prototype._updateFilterState</code> : Mettre à jour le statut coché selon l'url.
+* <code>Controller</code> : créer le lien entre le model et la view;
+* <code>Controller.prototype.setView</code> : initialiser la vue;
+* <code>Controller.prototype.showAll</code> : afficher toutes les tâches;
+* <code>Controller.prototype.showActive</code> : afficher les tâches actives uniquement;
+* <code>Controller.prototype.showCompleted</code> : afficher les tâches terminées uniquement;
+* <code>Controller.prototype.addItem</code> : ajouter une tâche;
+* <code>Controller.prototype.editItem</code> : modifier le titre d'une tâche;
+* <code>Controller.prototype.editItemSave</code> : enregistrer une tâche dont le titre a été modifié;
+* <code>Controller.prototype.editItemCancel</code> : annuler la modification du titre d'une tâche;
+* <code>Controller.prototype.removeItem</code> : supprimer une tâche;
+* <code>Controller.prototype.removeCompletedItems</code> : supprimer tous les tâches terminées;
+* <code>Controller.prototype.toggleComplete</code> : cocher ou décocher une tâche;
+* <code>Controller.prototype.toggleAll</code> : cocher ou décocher tous les tâches;
+* <code>Controller.prototype._updateCount</code> : mettre à jour le nombre de tâches;
+* <code>Controller.prototype._filter</code> : filtrer les tâches selon leur statut;
+* <code>Controller.prototype._updateFilterState</code> : mettre à jour le statut coché selon l'url.
 
 ### [store.js](https://github.com/MadeInFck/projet8-oc-frontend/tree/master/js/store.js)
 Ce fichier crée une nouvel objet qui sera la base de données. Cette base est stockée dans le _LocalStorage_ du navigateur. À noter que ces méthodes ne sont appelées que dans le fichier <code>[model.js](https://github.com/MadeInFck/projet8-oc-frontend/tree/master/js/model.js)</code>.
