@@ -66,17 +66,25 @@ A noter que la <code>view</code> associée ne contient pas de <code>html</code> 
 La fonction <code>setView</code> gère, quant à elle, le chargement de la view en fonction de l'url actuelle. Cette fonction est appelée au chargement de la page, mais également lorsque le hashtag de l'url change.
 
 ### [helpers.js](https://github.com/MadeInFck/projet8-oc-frontend/tree/master/js/helpers.js)
-Ce n'est pas le fichier le plus important, mais il est primordiale d'aller le lire avant les autres si on souhaite comprendre pleinement certains bouts de code dans les autres fichiers. Au lieu de charger une dépendance très lourde comme jQuery afin d'effectuer quelques opérations très légères, nous avons créé des helpers.
+Loin d'être le fichier le plus important, ce fichier permet néanmoins l'implémentation de quelques fonctions utilitaires simples et communément utilisés dans l'ensemble des fichiers JS. Ce procédé permet ainsi d'éviter le chargement d'un _framework_ tel que _Jquery_, ce qui alourdirait considérablement le poids de l'application pour l'utilisation de quelques fonctionnalités. 
 
-qs : Nommé ainsi pour querySelector, récupère le premier élément html d'après un sélecteur à l'intérieur d'un autre élement (scope).
-qsa : Nommé ainsi pour query SelectorAll, récupères tous les éléments html d'après un sélecteur à l'intérieur d'un autre élement (scope).
-$on : Attache un addEventListener à un élément existant.
-$delegate : Attache un gestionnaire d'évènements à un élément existant ou qui sera créé par la suite.
-$parent : Permet de récupérer le parent d'un élément html.
-forEach : Simplifie la gestion d'un forEach sur des éléments HTML.
+* qs : nommé ainsi pour querySelector, récupère le premier élément html d'après un sélecteur à l'intérieur d'un autre élement (scope).
+* qsa : nommé ainsi pour query SelectorAll, récupères tous les éléments html d'après un sélecteur à l'intérieur d'un autre élement (scope).
+* $on : attacher un addEventListener à un élément existant.
+* $delegate : attacher un gestionnaire d'évènements à un élément existant ou qui sera créé par la suite.
+* $parent : permettre de récupérer le parent d'un élément html.
+*forEach : simplifier la gestion d'un forEach sur des éléments HTML.
 
 ### [model.js](https://github.com/MadeInFck/projet8-oc-frontend/tree/master/js/model.js)
-Ce fichier va initialiser le model et s'occupera de récupérer et de gérer les informations dans la base. Nous allons décrire la fonction Model et ses méthodes. À noter que ces méthodes ne sont appelées que dans le fichier model.js, ainsi que dans le fichier controller.js qui va se charger de faire le lien entre la gestion des données et l'affichage des données.
+Ce fichier initialise le modèle et s'occupe de récupérer et de gérer les informations dans la base de données. Ces méthodes ne sont appelées que par les fichiers <code>[model.js](https://github.com/MadeInFck/projet8-oc-frontend/tree/master/js/model.js)</code> et <code>[controller.js](https://github.com/MadeInFck/projet8-oc-frontend/tree/master/js/controller.js)</code>.
+
+* Model : créer une nouvelle instance de <code>model</code>.
+* Model.prototype.create : créer un nouveau model de tâche.
+* Model.prototype.read : récupérer un ou plusieurs modèles du stockage existant.
+* Model.prototype.update : mettre à jour <code>model</code>.
+* Model.prototype.remove : supprimer un modèle du stockage.
+* Model.prototype.removeAll : supprimer tous les modèles du stockage.
+* Model.prototype.getCount : compter le nombre de tâches.
 
 ### [view.js](https://github.com/MadeInFck/projet8-oc-frontend/tree/master/js/view.js)
 Ce fichier va se concentrer sur l'affichage. Les fonctions vont se charger de prendre les données qu'on lui donne (depuis model.js via controller.js) et de les afficher en se servant du template qu'on aura défini dans template.js.
@@ -138,15 +146,6 @@ Store.prototype.findAll : Récupère tous les items de la base.
 Store.prototype.save : Enregistre un nouvel item, ou met à jour un item déjà existant.
 Store.prototype.remove : Retirer un item de la base.
 Store.prototype.drop : Efface toute la base.
-
-
-Model : Créé une nouvelle instance de model.
-Model.prototype.create : Créé un nouveau model de todo.
-Model.prototype.read : Recupère un ou plusieurs models de stockage existant.
-Model.prototype.update : Met à jour un model.
-Model.prototype.remove : Supprime un model du stockage.
-Model.prototype.removeAll : Supprime tous les models du stockage.
-Model.prototype.getCount : Compte le nombre de todos.
 
 ### [template.js](https://github.com/MadeInFck/projet8-oc-frontend/tree/master/js/template.js)
 Contrairement au modèle classique de MVC, le code HTML n'est pas géré dans la view mais dans le fichier template.js. Nous allons décrire la fonction Template et ses méthodes. À noter que ces méthodes ne sont appelées que dans les fichiers template.js et view.js.
