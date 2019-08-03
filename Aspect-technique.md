@@ -46,7 +46,7 @@ Enfin, le dossier test contient les tests unitaires déployés par le biais de J
 
 ## Fonctionnement technique dans le détail
 
-Parler du fonctionnement technique de l'application revient à décrire globalement la structure du dossier <code>js</code>. Ce répertoire contient 7 fichiers:
+Parler du fonctionnement technique de l'application revient à décrire globalement la structure du dossier <code>js</code>. Ce répertoire contient les 7 fichiers suivants :
 * app.js
 * helpers.js
 * model.js
