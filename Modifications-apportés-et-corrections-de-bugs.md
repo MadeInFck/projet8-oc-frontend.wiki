@@ -14,8 +14,13 @@ Une erreur 404 est systématiquement générée au chargement de l'application d
 
 ## Les modifications proposées
 
-#### * Les boucles <code>for</code>
-#### * Simplification par la fonction <code>trim</code>
-#### * Suppression de <code>findIndex</code>
-#### * Suppression de <code>console.log</code>
-#### * Le fichier <code>learn.json</code>
+#### Les boucles <code>for</code>
+[Le remplacement d'une double boucle <code>for</code>](https://github.com/MadeInFck/projet8-oc-frontend/commit/287a7dbff0170dacdc5f9b744a7f77b3a0e931aa) par une simple boucle permet de fluidifier le code.
+<br>
+D'une manière générale à travers tout le code, les boucles <code>for</code> implémentent une double déclaration de variable. Cela peut s'avérer plus économe pour les anciens navigateurs. A cet effet, aucune modification n'a été faite. Pour autant, les nouveaux navigateurs mettent en cache la valeur de seuil et ne sont pas impactés par cette moindre performance. 
+#### Simplification par la fonction <code>trim</code>
+[Remplacement d'un morceau de code](https://github.com/MadeInFck/projet8-oc-frontend/commit/94002b8bdac63961610cd82fd3066ed54596c692) par une fonction plus directe: <code>trim()</code>.
+#### Suppression de <code>console.log</code>
+[Suppression d'un morceau de code](https://github.com/MadeInFck/projet8-oc-frontend/commit/2d0bad43873354660ce32855de7d84b0c07238e7) inutile qui n'avait d'autre vocation que d'afficher une ligne via un console.log.
+#### Le fichier <code>learn.json</code>
+Fichier manquant dans le _package_ de l'application, une version a été retrouvée en ligne. Or celui-ci grève le temps de chargement alors qu'il s'avère inutile. Il a ainsi été tout simplement vidé. Ainsi, l'erreur spécifiant l'absence de ce fichier ne remonte plus. Une autre solution aurait consisté à tout simplement retirer la ligne <code>248 getFile('learn.json', Learn);</code> du fichier <code>node_modules/todomvc-common/base.js</code>.
