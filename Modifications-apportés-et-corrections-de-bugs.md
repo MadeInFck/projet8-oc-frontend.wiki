@@ -14,8 +14,8 @@ Une erreur 404 est systématiquement générée au chargement de l'application d
 
 ## Les modifications proposées
 
-* Les boucles <code>for</code>
-* Simplification par la fonction <code>trim</code>
-* Suppression de <code>findIndex</code>
-* Suppression de <code>console.log</code>
-* Le fichier <code>learn.json</code>
+#### * Les boucles <code>for</code>
+#### * Simplification par la fonction <code>trim</code>
+#### * Suppression de <code>findIndex</code>
+#### * Suppression de <code>console.log</code>
+#### * Le fichier <code>learn.json</code>
