@@ -65,9 +65,33 @@ L'aspect publicitaire, s'il est important à l'aune du business model de l'appli
 
 #### Accessibilité:
 Rien n'a été mis en place à cet effet dans aucune des 2 applications. Le manque de contraste de couleurs ou le non respect de règles de base ne permettent pas à une personne mal-voyante de pouvoir utiliser ces outils.
+De plus, les _id_ de l'application concurrente ne sont pas uniques, les images n'ont pas systématiquement de balises _alt_ et les formulaires de labels associés.
 
 #### Bonnes pratiques:
-
+Aucune des 2 applications n'est responsive.
+Le code JS n'est ni concaténé ni minifié, ce qui grève significativement la performance de l'application concurrente.
+Aucune des 2 applications n'est sécurisée par le protocole SSL et l'application concurrente utilise un _framework_ aux vulnérabilités connues.
+L'application concurrente offre une fonctionnalité, absente dans notre application, avec la possibilité d'imprimer assez sommairement les tâches entrées par l'utilisateur.
+Enfin, aucune de ces 2 applications ne remplit les critères d'une Progressive Web App (PWA) avec une utilisation _offline_ avancée alors que ce pourrait être une fonctionnalité intéressante.
 
 #### Référencement:
+Aucune des 2 applications ne met en oeuvre une stratégie de référencement et d'aide aux robots des moteurs de recherche. Le code HTML (application concurrente), la gestion des icônes et les balises <code>meta</code> pour le référencement sur _facebook_ et _twitter_ ne le permettent pas forcément pour le moment pour ces 2 applications.
 
+
+## Points d'attention pour faire évoluer notre application favorablement:
+
+### Aspects techniques à implémenter:
+https://www.accede-web.com/
+HTTPS
+Responsive
+concaténation + minification
+Utilisation offline
+Manifest + tailles différentes icones
+Cache
+référencement
+
+### Fonctionnalités potentiellement intéressantes
+Pages d'aide et d'informations	
+Assigner des dates aux todos
+Partage réseaux sociaux
+Monétisation
