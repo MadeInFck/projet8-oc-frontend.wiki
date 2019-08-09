@@ -80,18 +80,24 @@ Aucune des 2 applications ne met en oeuvre une stratégie de référencement et 
 
 ## Points d'attention pour faire évoluer notre application favorablement:
 
+Plusieurs points ont été évoqués pour améliorer notre application. Ces aspects sont catégorisables entre les aspects purement techniques et des fonctionnalités qui seraient intéressantes pour rendre notre application plus attractives.
+
 ### Aspects techniques à implémenter:
-https://www.accede-web.com/
-HTTPS
-Responsive
-concaténation + minification
-Utilisation offline
-Manifest + tailles différentes icones
-Cache
-référencement
+
+* l'accessibilité doit être repensée pour permettre son utilisation par le maximum de personnes. Pour cela, suivre les [recommandations d'Accede-Web](https://www.accede-web.com/);
+* il convient également de sécuriser l'accès à notre application en lui adjoignant un certificat SSL;
+* Être _responsive_ sera également un gage d'accès par la majorité des plateformes;
+* un référencement naturel de qualité pour que les moteurs de recherche puissent proposer notre application en bonne place sur les pages de résultat;
+* une gestion des scripts utilisés facilitée par la concaténation et la minification des fichiers <code>JS</code>;
+* Enfin, une implémentation style PWA apporterait un support agréable pour les utilisateurs:
+   + utilisation offline
+   + l'implémentation d'un fichier <code>manifest.json</code> pour pouvoir installer cette application ainsi que la mise en oeuvre de tailles différentes pour les icônes pour une meilleure expérience utilisateur;
+   + mise en cache des données avec une synchronisation possible en ligne.
 
 ### Fonctionnalités potentiellement intéressantes
-Pages d'aide et d'informations	
-Assigner des dates aux todos
-Partage réseaux sociaux
-Monétisation
+
+A étudier pour offrir un panel plus large d'options:
+* une page d'aide et d'information;	
+* assigner des dates aux todos;
+* le partage réseaux sociaux;
+* la monétisation si cela devait correspondre au business model choisi.
