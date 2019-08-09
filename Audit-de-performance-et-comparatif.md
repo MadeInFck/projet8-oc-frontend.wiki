@@ -2,27 +2,27 @@
 
 Plusieurs outils en lignes ou extensions de navigateur permettent d'auditer la performance d'une application. A titre d'exemple GTMetrix et Lighthouse ont été utilisés dans notre cas.
 
-### * Résumé du compte-rendu fourni par GTMetrix:
+### Résumé du compte-rendu fourni par GTMetrix:
 #### Notre application
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/gtmetrix_todolistapp.png"/>
 
 #### L'application concurrente
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/gtmetrix_todolistme.png"/>
 
-### * Résumé du compte-rendu fourni par LightHouse:
+### Résumé du compte-rendu fourni par LightHouse:
 #### Notre application
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/perfo_todolistapp.png"/>
 
 #### L'application concurrente
 <img src="https://github.com/MadeInFck/projet8-oc-frontend/blob/master/images/perfo_todolistme.png"/>
 
-### * Première analyse
+### Première analyse
 * La performance globale de notre application est de loin supérieure à l'application concurrente. Cela est essentiellement dû au poids de l'applicatif et au temps de chargement. Une analyse plus détaillée sera réalisée infra notamment sur l'utilisation des _framework_, des images et le nombre de requêtes faites par chaque application.
 * Les performances en termes d'accessibilité et de référencement sont assez similaire. Un effort va s'imposer dans ces deux domaines pour rendre notre application plus attractive.
 * En termes de bonnes pratiques, notre application obtient un score satisfaisant mais qui laisse la place à quelques voies d'amélioration.
 
 
-### * Plus dans le détail
+### Plus dans le détail
 #### Poids et contenu de l'applicatif:
 Notre application reste très légère (33Ko) une fois comparée avec l'application concurrente (1.2Mo).
 Ce constat est d'ailleurs aggravé par le chargement des images publicitaires pour l'application concurrente.
