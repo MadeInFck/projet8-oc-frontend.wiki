@@ -155,7 +155,7 @@ Contrairement au modèle classique de MVC, le code HTML n'est pas géré dans la
 
 
 ## Tests unitaires
-Le _framework utilisé est Jasmine et permet de mettre en oeuvre les tests créés pour cette application. Pour accéder aux résultats des tests, il suffit d'ouvrir le fichier <code>[SpecRunner.html](https://github.com/MadeInFck/projet8-oc-frontend/blob/master/test/ControllerSpec.js)</code> dans votre navigateur, fichier situé dans le dossier test.
+Le _framework_ utilisé est Jasmine et permet de mettre en oeuvre les tests créés pour cette application. Pour accéder aux résultats des tests, il suffit d'ouvrir le fichier <code>[SpecRunner.html](https://github.com/MadeInFck/projet8-oc-frontend/blob/master/test/ControllerSpec.js)</code> dans votre navigateur, fichier situé dans le dossier test.
 
 Les tests se trouvent dans le fichier <code>[ControllerSpec.js](https://github.com/MadeInFck/projet8-oc-frontend/blob/master/test/ControllerSpec.js)</code> et vérifient la plupart des cas d'utilisation du site.
 <br>
